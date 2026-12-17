@@ -1,0 +1,22 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+opencv-python
+torch
+torchvision
+torchaudio
+pytorch-lightning
+sentencepiece
+scikit-image
+tqdm
+ffmpeg-python
+groq
+python-dotenv
+pydantic
+jiwer
+psutil
+
+#  .\venv\Scripts\Activate.ps1
+#  -m uvicorn backend.main:app --reload
+

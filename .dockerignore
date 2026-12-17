@@ -1,0 +1,32 @@
+
+# Local Python environment
+venv/
+.venv/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.egg-info/
+
+# Git metadata
+.git
+**/.git
+
+# Editor configuration
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Development and evaluation
+notebook/
+benchmarks/
+tests/
+test_data/
+test_folder/
+cpu_evaluation.csv
+
+# Temporary uploads
+uploads/

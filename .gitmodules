@@ -1,0 +1,9 @@
+[submodule "auto_avsr"]
+	path = auto_avsr
+	url = https://github.com/mpc001/auto_avsr.git
+[submodule "face_detection"]
+	path = face_detection
+	url = https://github.com/hhj1897/face_detection.git
+[submodule "face_alignment"]
+	path = face_alignment
+	url = https://github.com/hhj1897/face_alignment.git
