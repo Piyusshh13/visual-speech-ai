@@ -12,8 +12,7 @@ An end-to-end ML engineering application integrating a pretrained Auto-AVSR mode
 
 Record a short clip using the webcam or upload a video. Generate a visual-only transcript and optionally refine its wording using an LLM. The interface preserves the original prediction for comparison.
 
-![Application Demo](./Screenshot%20%283415%29.png)
-
+![Application Demo](docs/images/application-demo.png)
 
 ## Problem statement
 
@@ -70,7 +69,7 @@ These are small-sample baseline results, not full LRS3 benchmark results or Clou
 
 The deployed application exposes preprocessing and model inference timings separately. Detection is performed at reduced image scale and at a configured landmark stride to reduce repeated detection work.
 
-![Inference Performance](./Screenshot%20%283416%29.png)
+![Inference Performance](docs/images/inference-performance.png)
 
 ### Example Cloud Run request
 
@@ -89,7 +88,7 @@ The deployed application exposes preprocessing and model inference timings separ
 | Real-time factor | 7.36× |
 | Optional LLM refinement | 0.94 s |
 
-![Processing Stages](./Screenshot%20%283417%29.png)
+![Processing Stages](docs/images/processing-stages.png)
 
 | Processing stage | Time |
 |---|---:|
